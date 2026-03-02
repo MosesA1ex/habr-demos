@@ -17,9 +17,9 @@ SQL-скрипты к статье на Хабре: **Streamhouse на прак�
 |-----------|--------|------|
 | Apache Flink | 1.20.1 | Вычисления, SQL |
 | Apache Fluss | 0.8.0 | Горячий слой |
-| Apache Paimon | — | Холодный слой (Lakehouse) |
+| Apache Paimon | paimon-s3-1.0.0.jar | Холодный слой (Lakehouse) |
 | StarRocks | 4.0.6 | OLAP-аналитика |
-| MinIO | — | S3-совместимое хранилище |
+| MinIO | RELEASE.2025-09-07 | S3-совместимое хранилище |
 | ZooKeeper | 3.9.2 | Координация Fluss |
 
 ## Как запустить
